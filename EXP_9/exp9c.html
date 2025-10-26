@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form Validation</title>
+    <script src="exp9c.js" defer></script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        input { margin-bottom: 10px; display: block; }
+        span { color: red; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <h1>Registration Form</h1>
+
+    <form id="registrationForm" onsubmit="return validateForm()">
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter Name">
+        <span id="nameError"></span>
+
+        <label for="mobile">Mobile:</label>
+        <input type="text" id="mobile" placeholder="Enter Mobile Number">
+        <span id="mobileError"></span>
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" placeholder="Enter Email">
+        <span id="emailError"></span>
+
+        <br>
+        <input type="submit" value="Register">
+    </form>
+
+    <p id="successMessage" style="color:green;"></p>
+</body>
+</html>

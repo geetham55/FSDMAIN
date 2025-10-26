@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Different Output Methods</title>
+</head>
+<body>
+  <h2>Display Output</h2>
+
+  <p id="output1"></p>
+
+  <script>
+    alert('This is an alert box!');
+    document.write('<p>This is using document.write()</p>');
+    document.getElementById('output1').innerHTML = 'This text is added using innerHTML.';
+    console.log('This message is logged to the console');
+  </script>
+</body>
+</html>

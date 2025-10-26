@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Profile Links</title>
+</head>
+<body>
+    <h1>Profile Images</h1>
+
+    <p>Click on the images to navigate to the respective profiles:</p>
+
+    <a href="https://www.google.com/" target="_blank">
+        <img src="C:\Users\SITE IT LAB\Downloads\abhi-verma-WH3gEB21roA-unsplash.jpg" 
+             alt="Your Image" width="150" height="150">
+    </a>
+    <p>Your Profile</p>
+
+    <a href="https://www.microsoft.com" target="_blank">
+        <img src="friends_image.jpg" alt="Friend's Image" width="150" height="150">
+    </a>
+    <p>Friend's Profile</p>
+
+</body>
+</html>

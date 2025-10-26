@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Different Input Methods</title>
+</head>
+<body>
+  <h2>Input Examples</h2>
+
+  <form id="myForm">
+    <label for="inputText">Enter Text: </label>
+    <input type="text" id="inputText" />
+    <button type="button" onclick="showInput()">Submit</button>
+  </form>
+
+  <script>
+    let name = prompt('What is your name?');
+    console.log('Name from prompt:', name);
+
+    function showInput() {
+      let inputValue = document.getElementById('inputText').value;
+      alert('You typed: ' + inputValue);
+    }
+  </script>
+</body>
+</html>
+

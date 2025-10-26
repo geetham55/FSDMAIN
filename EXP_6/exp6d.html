@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Voter Eligibility</title>
+  <style>
+    table {
+      width: 50%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      text-align: center;
+    }
+    th, td {
+      border: 1px solid #444;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center;">Voter Eligibility Checker</h2>
+
+  <script>
+    const voterName = prompt('Enter your name:');
+    let age = prompt('Enter your age:');
+    age = Number(age);
+    let canVote = age >= 18 ? 'Yes, you can vote.' : 'No, you cannot vote.';
+
+    document.write(`
+      <table>
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Eligible to Vote?</th>
+        </tr>
+        <tr>
+          <td>${voterName}</td>
+          <td>${age}</td>
+          <td>${canVote}</td>
+        </tr>
+      </table>
+    `);
+  </script>
+</body>
+</html>
